@@ -1,1 +1,13 @@
+# Claude Code — protocol state
+.claude/pending-index-updates.txt
+.claude/settings.local.json
+.claude/worktrees/
+
+# Project-specific ignores go below
+# ---------------------------------
+
+# Python bytecode from the protocol scripts and the asset generators
+__pycache__/
+
+# Store upload zips (rebuilt from source for each release)
 dist/
